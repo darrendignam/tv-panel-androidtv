@@ -53,6 +53,9 @@ adb shell am force-stop com.gathin.tvhome
 Then press Home and pick the launcher. [cleanyourtv](https://github.com/Gathin23/cleanyourtv) covers the rest:
 making it Home on TVs that do not offer a choice, its other switches and themes, and turning off the stock home.
 
+On a Sony remote, the Apps button only reaches Settings once the stock home is off.
+[apps-key-androidtv](https://github.com/darrendignam/apps-key-androidtv) makes it open the App library.
+
 ## Licences
 
 Own code: MIT ([LICENSE](LICENSE)). `launcher/`: MIT, © Gathin ([launcher/LICENSE](launcher/LICENSE)), with its
