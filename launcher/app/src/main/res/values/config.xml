@@ -528,7 +528,7 @@
          panel. The widget's own app fetches and draws; the launcher only shows it and stays offline. Needs a
          one-time grant over ADB, appwidget grantbind for com.gathin.tvhome (themes/README.md has the command);
          without it, or with the app missing, Home stays as it is. Empty = off: no widget host is created. A theme can set "home_widget". -->
-    <string name="home_widget" translatable="false"></string>
+    <string name="home_widget" translatable="false">home.tv.panel/.widget.PanelWidget</string>
 
     <!-- Time-of-day backdrop behind everything: a dark gradient that follows the clock, with a warm
          horizon glow around sunrise and sunset. 0 keeps the plain background (the default); 1 to 100
