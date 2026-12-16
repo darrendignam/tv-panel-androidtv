@@ -523,6 +523,13 @@
          online. A theme can set "game_day". -->
     <string name="game_day" translatable="false"></string>
 
+    <!-- One app widget in the band between the clock and the dock, named by its provider component
+         (package/class, as `adb shell dumpsys appwidget` lists it), riding up and fading with the grid like the F1
+         panel. The widget's own app fetches and draws; the launcher only shows it and stays offline. Needs a
+         one-time grant over ADB, appwidget grantbind for com.gathin.tvhome (themes/README.md has the command);
+         without it, or with the app missing, Home stays as it is. Empty = off: no widget host is created. A theme can set "home_widget". -->
+    <string name="home_widget" translatable="false"></string>
+
     <!-- Time-of-day backdrop behind everything: a dark gradient that follows the clock, with a warm
          horizon glow around sunrise and sunset. 0 keeps the plain background (the default); 1 to 100
          sets its opacity. Around 60 reads clearly without hiding a wallpaper. Can also be set with

@@ -204,6 +204,8 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
     private TextView raceKicker, raceHeadline, raceSessions, raceWhen;
     /** game_day: each team's next game from an add-on, rotating in the race panel; null when the key is off. */
     private GameDay gameDay;
+    /** home_widget: another app's widget between the clock and the dock; null when the key is off or not granted. */
+    private HomeWidget homeWidget;
     private View raceBar;
     private LinearLayout racePager;
     private long rotationStart;
@@ -609,6 +611,7 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         raceBar = findViewById(R.id.raceBar);
         racePager = findViewById(R.id.racePager);
         gameDay = GameDay.create(this, cfg.gameDay, handler, this::updatePanel);
+        homeWidget = HomeWidget.create(this, cfg.homeWidget, findViewById(R.id.homeWidget));
         // The rotation runs on the clock that never jumps: setting the TV's time must not stall or stretch a turn.
         rotationStart = SystemClock.elapsedRealtime();
         showStats = cfg.showStats;
@@ -750,6 +753,8 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
             // A single row never shows the names under its tiles (the title above the row names the app), so the
             // 7dp gap and 22dp label item_app.xml keeps for them would only lift the row: sit it that much lower.
             if (singleRow && !cfg.alwaysShowNames) want += (int) (29 * density);
+            // home_widget: the band between the clock and the dock row, measured once this layout has settled.
+            if (homeWidget != null) grid.post(this::placeHomeWidget);
             if (grid.getPaddingTop() != want) {
                 grid.setPadding(grid.getPaddingLeft(), want, grid.getPaddingRight(), grid.getPaddingBottom());
                 // A vertical grid parks the dock on the new padding line by scrolling (onTileFocused); a sideways
@@ -806,13 +811,15 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
 
         // game_day: the panel above the dock rides up with the cards instead of being covered by them, and fades
         // out by the time it reaches the clock. The grid's own offset is read, so a jump (Home, a restored focus)
-        // lands right too.
-        if (gameDay != null) {
+        // lands right too. home_widget's band does the same.
+        if (gameDay != null || homeWidget != null) {
             View clockBlock = findViewById(R.id.leftBlock);
             grid.addOnScrollListener(new RecyclerView.OnScrollListener() {
                 @Override
                 public void onScrolled(@NonNull RecyclerView rv, int dx, int dy) {
                     int shift = rv.canScrollVertically(-1) ? rv.computeVerticalScrollOffset() : 0;
+                    if (homeWidget != null) homeWidget.scrolled(shift);
+                    if (gameDay == null) return;
                     racePanel.setTranslationY(-shift);
                     int room = Math.max(1, racePanel.getTop() - clockBlock.getBottom());
                     racePanel.setAlpha(Math.max(0f, 1f - shift / (float) room));
@@ -1194,6 +1201,7 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         }
         if (showStats) startStats();
         if (gameDay != null) gameDay.start();
+        if (homeWidget != null) homeWidget.start();
         sky.update();
         wallpaperPlayer.start();
         handler.postDelayed(minuteTick, MINUTE_MS);
@@ -1380,6 +1388,7 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         startPending = null;   // leaving Home before the network came back: the boot's app stays closed
         stopStats();
         if (gameDay != null) gameDay.stop();
+        if (homeWidget != null) homeWidget.stop();
         handler.removeCallbacks(turnTick);
         if (lamp != null) lamp.stop();
         cancelPendingFocusScroll();
@@ -2742,6 +2751,19 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         if (adapter.appCount() == 0) { firstTopButton().requestFocus(); return; }
         int lastRow = ((adapter.appCount() - 1) / COLUMNS) * COLUMNS;
         focusTile(Math.min(lastRow + lastFocused % COLUMNS, adapter.appCount() - 1));
+    }
+
+    /** home_widget: between the clock's bottom and the dock row's top, both in the widget's own parent. */
+    private void placeHomeWidget() {
+        if (homeWidget == null || isDestroyed()) return;
+        int[] at = new int[2];
+        root.getLocationInWindow(at);
+        int rootTop = at[1];
+        clockBlock.getLocationInWindow(at);
+        int clockBottom = at[1] - rootTop + clockBlock.getHeight();
+        grid.getLocationInWindow(at);
+        int dockTop = at[1] - rootTop + grid.getPaddingTop();
+        homeWidget.place(clockBottom, dockTop, density);
     }
 
     private void focusLibrary() {

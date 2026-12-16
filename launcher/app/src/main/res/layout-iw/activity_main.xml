@@ -124,6 +124,19 @@
             android:visibility="gone" />
     </LinearLayout>
 
+    <!-- home_widget (HomeWidget): another app's widget in the band between the clock and the dock. Its top and
+         height follow the clock and the dock in code; never focused. -->
+    <FrameLayout
+        android:id="@+id/homeWidget"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_gravity="top"
+        android:layout_marginStart="36dp"
+        android:layout_marginEnd="36dp"
+        android:focusable="false"
+        android:descendantFocusability="blocksDescendants"
+        android:visibility="gone" />
+
     <!-- Cinematic top shelf: darkens the edge behind the shelf and the lower half, so the text and the
          dock stay readable over the artwork. -->
     <View
