@@ -1,0 +1,22 @@
+{
+  "columns": 6,
+  "fill_dock": false,
+  "app_library": true,
+  "library_ok_opens": true,
+  "tile_menu": true,
+  "background_color": "#000000",
+  "wallpaper": false,
+  "home_idle_clock_minutes": 0,
+  "cinematic_home": false,
+  "dock_title": false,
+  "dock_glass": true,
+  "dock_opacity": 65,
+  "icon_only_buttons": true,
+  "ambient_glow": false,
+  "app_glow": false,
+  "focus_overshoot": false,
+  "advanced_effects": true,
+  "clock_glow": false,
+  "library_grid_columns": 8,
+  "library_recent_apps": true
+}
