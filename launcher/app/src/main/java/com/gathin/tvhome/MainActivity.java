@@ -1085,7 +1085,11 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         // Home, a key helper's invisible trampoline only pauses it.
         libraryOverApp = !started || SystemClock.uptimeMillis() - startedAt < LIBRARY_OVER_APP_MS;
         getWindow().getDecorView().post(() -> {
-            if (!isFinishing() && !isDestroyed()) onLibraryRequested();
+            if (isFinishing() || isDestroyed()) return;
+            boolean overApp = libraryOverApp;
+            onLibraryRequested();
+            libraryFromKey = true;   // closing it shows Home as the key found it, not the pill at the grid's end
+            libraryFromApp = overApp;
         });
         return true;
     }
@@ -1863,12 +1867,29 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         libraryFocusPending = false;
         libraryFromTopBar = false;
         libraryFromVpnPill = false;
+        libraryFromKey = false;
         appLibrary = new AppLibraryDialog(this, animations, reducedMotion, appLibrarySelection, libraryOkOpens, adapter::containsPackage, () -> reloadApps(false), () -> {
             appLibrary = null;
             openPopup = null;
             if (libraryFromTopBar) {
                 libraryFromTopBar = false;
                 btnLibraryTop.requestFocus();
+                return;
+            }
+            if (libraryFromKey) {
+                libraryFromKey = false;
+                // Over an app, Home from the top with the first dock tile focused, as the Home key shows it; from
+                // Home, the tile that had focus.
+                if (libraryFromApp) {
+                    grid.scrollToPosition(0);
+                    lastFocused = 0;
+                    lastFocusedKey = adapter.getItemCount() > 0 ? adapter.keyAt(0) : null;
+                }
+                int found = adapter.positionOf(lastFocusedKey);
+                int position = found >= 0 ? found : lastFocused;
+                grid.post(() -> {
+                    if (appLibrary == null && !isFinishing()) focusTile(position);
+                });
                 return;
             }
             boolean fromVpnPill = libraryFromVpnPill;
@@ -3162,6 +3183,9 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
     private boolean libraryFromTopBar;
     /** The open library came from the VPN pill (vpn_pill, no VPN app): closing it returns there while the pill still shows. */
     private boolean libraryFromVpnPill;
+    /** The open library came from the Apps key (ACTION_APP_LIBRARY); with libraryFromApp, it was pressed over an app. */
+    private boolean libraryFromKey;
+    private boolean libraryFromApp;
 
     /** Turns a labelled top pill into the round TopButtonIcon shape: no text, the icon centred by even padding. */
     private void makeIconOnly(TextView pill) {
