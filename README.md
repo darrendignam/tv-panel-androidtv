@@ -56,4 +56,6 @@ making it Home on TVs that do not offer a choice, its other switches and themes,
 ## Licences
 
 Own code: MIT ([LICENSE](LICENSE)). `launcher/`: MIT, © Gathin ([launcher/LICENSE](launcher/LICENSE)), with its
-font (OFL) and icons (MIT) as in its licence files. The panel's data and map credits are in its README.
+font (OFL) and icons (MIT) as in its licence files; `tools/docker/Dockerfile` is cleanyourtv's too
+([tools/docker/LICENSE.cleanyourtv](tools/docker/LICENSE.cleanyourtv)). The panel's data and map credits are in its
+README.
