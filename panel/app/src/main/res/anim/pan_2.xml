@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 2 quarter pages at 125 design px a second, after the page's 0.7 s glide in and 2 s on its soonest departures;
+     done before the column's 12 s turn ends (panel_news.xml). -->
+<translate xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="2160"
+    android:fillAfter="true"
+    android:fromYDelta="0"
+    android:interpolator="@android:anim/accelerate_decelerate_interpolator"
+    android:startOffset="2700"
+    android:toYDelta="-50%p" />

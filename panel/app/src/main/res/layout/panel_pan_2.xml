@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A departures page 2 quarter pages taller than the column: shown from the top, then panned down by
+     layoutAnimation (anim/pan_2). The picture is fitted to the width, so its height is exactly what was drawn. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutAnimation="@anim/pan_2_layout">
+
+    <ImageView
+        android:id="@+id/image"
+        android:layout_width="match_parent"
+        android:layout_height="1700dp"
+        android:scaleType="fitStart"
+        android:importantForAccessibility="no" />
+</FrameLayout>

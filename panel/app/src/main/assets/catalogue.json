@@ -1,0 +1,971 @@
+{
+ "basel": {
+  "name": "Basel",
+  "latitude": 47.5596,
+  "longitude": 7.5886
+ },
+ "landmarks": [
+  {
+   "name": "Feldberg",
+   "latitude": 47.874,
+   "longitude": 8.004
+  },
+  {
+   "name": "Klewenalp",
+   "latitude": 46.9387,
+   "longitude": 8.4757
+  },
+  {
+   "name": "Freiburg Minster",
+   "latitude": 47.9955,
+   "longitude": 7.8529
+  },
+  {
+   "name": "Rhine Falls",
+   "latitude": 47.6779,
+   "longitude": 8.6155
+  },
+  {
+   "name": "Lucerne Chapel Bridge",
+   "latitude": 47.0517,
+   "longitude": 8.3075
+  },
+  {
+   "name": "Mulhouse",
+   "latitude": 47.7508,
+   "longitude": 7.3359
+  },
+  {
+   "name": "Grand Ballon",
+   "latitude": 47.901,
+   "longitude": 7.098
+  },
+  {
+   "name": "Chasseral",
+   "latitude": 47.133,
+   "longitude": 7.058
+  },
+  {
+   "name": "Zürich Grossmünster",
+   "latitude": 47.37,
+   "longitude": 8.544
+  },
+  {
+   "name": "Bern Zytglogge",
+   "latitude": 46.948,
+   "longitude": 7.4474
+  },
+  {
+   "name": "Matterhorn",
+   "latitude": 45.9763,
+   "longitude": 7.6586
+  },
+  {
+   "name": "Jungfraujoch",
+   "latitude": 46.5474,
+   "longitude": 7.9854
+  },
+  {
+   "name": "Lugano",
+   "latitude": 46.0037,
+   "longitude": 8.9511
+  },
+  {
+   "name": "Geneva Jet d'Eau",
+   "latitude": 46.2074,
+   "longitude": 6.1557
+  },
+  {
+   "name": "St. Moritz",
+   "latitude": 46.4983,
+   "longitude": 9.839
+  },
+  {
+   "name": "Säntis",
+   "latitude": 47.2494,
+   "longitude": 9.3433
+  },
+  {
+   "name": "Lausanne Cathedral",
+   "latitude": 46.5228,
+   "longitude": 6.6355
+  },
+  {
+   "name": "Eiffel Tower",
+   "latitude": 48.8584,
+   "longitude": 2.2945
+  },
+  {
+   "name": "Big Ben",
+   "latitude": 51.5007,
+   "longitude": -0.1246
+  },
+  {
+   "name": "Colosseum",
+   "latitude": 41.8902,
+   "longitude": 12.4922
+  },
+  {
+   "name": "Brandenburg Gate",
+   "latitude": 52.5163,
+   "longitude": 13.3777
+  },
+  {
+   "name": "Sagrada Família",
+   "latitude": 41.4036,
+   "longitude": 2.1744
+  },
+  {
+   "name": "Acropolis",
+   "latitude": 37.9715,
+   "longitude": 23.7257
+  },
+  {
+   "name": "Prague Castle",
+   "latitude": 50.0909,
+   "longitude": 14.4005
+  },
+  {
+   "name": "St. Stephen's, Vienna",
+   "latitude": 48.2085,
+   "longitude": 16.3731
+  },
+  {
+   "name": "Rijksmuseum",
+   "latitude": 52.36,
+   "longitude": 4.8852
+  },
+  {
+   "name": "Little Mermaid",
+   "latitude": 55.6929,
+   "longitude": 12.5993
+  },
+  {
+   "name": "St. Sophia, Kyiv",
+   "latitude": 50.4529,
+   "longitude": 30.5143
+  },
+  {
+   "name": "Belém Tower",
+   "latitude": 38.6916,
+   "longitude": -9.216
+  },
+  {
+   "name": "Hagia Sophia",
+   "latitude": 41.0086,
+   "longitude": 28.9802
+  },
+  {
+   "name": "Edinburgh Castle",
+   "latitude": 55.9486,
+   "longitude": -3.1999
+  }
+ ],
+ "capitals": [
+  {
+   "name": "Bern",
+   "latitude": 46.948,
+   "longitude": 7.447,
+   "source": "meteoswiss:BER"
+  },
+  {
+   "name": "London",
+   "latitude": 51.507,
+   "longitude": -0.128,
+   "source": "dwd:03772"
+  },
+  {
+   "name": "Dublin",
+   "latitude": 53.35,
+   "longitude": -6.26,
+   "source": "dwd:03969"
+  },
+  {
+   "name": "Paris",
+   "latitude": 48.857,
+   "longitude": 2.352,
+   "source": "dwd:07149"
+  },
+  {
+   "name": "Madrid",
+   "latitude": 40.417,
+   "longitude": -3.704,
+   "source": "dwd:08221"
+  },
+  {
+   "name": "Lisbon",
+   "latitude": 38.722,
+   "longitude": -9.139,
+   "source": "dwd:08579"
+  },
+  {
+   "name": "Rome",
+   "latitude": 41.893,
+   "longitude": 12.483,
+   "source": "dwd:16245"
+  },
+  {
+   "name": "Berlin",
+   "latitude": 52.52,
+   "longitude": 13.405,
+   "source": "dwd:10384"
+  },
+  {
+   "name": "Warsaw",
+   "latitude": 52.23,
+   "longitude": 21.012,
+   "source": "dwd:12375"
+  },
+  {
+   "name": "Vienna",
+   "latitude": 48.208,
+   "longitude": 16.373,
+   "source": "dwd:11035"
+  },
+  {
+   "name": "Prague",
+   "latitude": 50.075,
+   "longitude": 14.438,
+   "source": "dwd:11518"
+  },
+  {
+   "name": "Budapest",
+   "latitude": 47.498,
+   "longitude": 19.04,
+   "source": "dwd:12843"
+  },
+  {
+   "name": "Stockholm",
+   "latitude": 59.329,
+   "longitude": 18.069,
+   "source": "dwd:02464"
+  },
+  {
+   "name": "Oslo",
+   "latitude": 59.914,
+   "longitude": 10.752,
+   "source": "dwd:01492"
+  },
+  {
+   "name": "Helsinki",
+   "latitude": 60.17,
+   "longitude": 24.938,
+   "source": "dwd:02974"
+  },
+  {
+   "name": "Copenhagen",
+   "latitude": 55.676,
+   "longitude": 12.568,
+   "source": "dwd:06180"
+  },
+  {
+   "name": "Amsterdam",
+   "latitude": 52.368,
+   "longitude": 4.904,
+   "source": "dwd:06240"
+  },
+  {
+   "name": "Brussels",
+   "latitude": 50.85,
+   "longitude": 4.352
+  },
+  {
+   "name": "Athens",
+   "latitude": 37.984,
+   "longitude": 23.728,
+   "source": "dwd:16716"
+  },
+  {
+   "name": "Bucharest",
+   "latitude": 44.427,
+   "longitude": 26.103,
+   "source": "dwd:15421"
+  },
+  {
+   "name": "Kyiv",
+   "latitude": 50.45,
+   "longitude": 30.523,
+   "source": "dwd:33345"
+  },
+  {
+   "name": "Belgrade",
+   "latitude": 44.787,
+   "longitude": 20.457,
+   "source": "dwd:13274"
+  },
+  {
+   "name": "Istanbul",
+   "latitude": 41.008,
+   "longitude": 28.978,
+   "source": "dwd:17060"
+  },
+  {
+   "name": "Reykjavik",
+   "latitude": 64.147,
+   "longitude": -21.942,
+   "source": "dwd:04030"
+  },
+  {
+   "name": "Riga",
+   "latitude": 56.95,
+   "longitude": 24.105,
+   "source": "dwd:26422"
+  },
+  {
+   "name": "Minsk",
+   "latitude": 53.9,
+   "longitude": 27.559,
+   "source": "dwd:26850"
+  },
+  {
+   "name": "Moscow",
+   "latitude": 55.756,
+   "longitude": 37.617,
+   "source": "dwd:27612"
+  },
+  {
+   "name": "Sofia",
+   "latitude": 42.698,
+   "longitude": 23.322,
+   "source": "dwd:15614"
+  },
+  {
+   "name": "Zagreb",
+   "latitude": 45.815,
+   "longitude": 15.982,
+   "source": "dwd:14241"
+  },
+  {
+   "name": "Tunis",
+   "latitude": 36.806,
+   "longitude": 10.181
+  },
+  {
+   "name": "Algiers",
+   "latitude": 36.754,
+   "longitude": 3.059
+  },
+  {
+   "name": "Ankara",
+   "latitude": 39.934,
+   "longitude": 32.86,
+   "source": "dwd:17128"
+  },
+  {
+   "name": "Edinburgh",
+   "latitude": 55.953,
+   "longitude": -3.188
+  },
+  {
+   "name": "Barcelona",
+   "latitude": 41.389,
+   "longitude": 2.159,
+   "source": "dwd:08181"
+  },
+  {
+   "name": "Munich",
+   "latitude": 48.137,
+   "longitude": 11.575,
+   "source": "dwd:10865"
+  },
+  {
+   "name": "Milan",
+   "latitude": 45.464,
+   "longitude": 9.19,
+   "source": "dwd:16080"
+  }
+ ],
+ "peaks": [
+  {
+   "name": "Feldberg",
+   "latitude": 47.874,
+   "longitude": 8.004,
+   "altitude": 1493,
+   "source": "dwd:10908"
+  },
+  {
+   "name": "Klewenalp",
+   "latitude": 46.9387,
+   "longitude": 8.4757,
+   "altitude": 1600
+  },
+  {
+   "name": "Chasseral",
+   "latitude": 47.133,
+   "longitude": 7.058,
+   "altitude": 1607,
+   "source": "slf:CSL2"
+  },
+  {
+   "name": "Belchen",
+   "latitude": 47.8225,
+   "longitude": 7.8336,
+   "altitude": 1414
+  },
+  {
+   "name": "Grand Ballon",
+   "latitude": 47.901,
+   "longitude": 7.098,
+   "altitude": 1424
+  }
+ ],
+ "resorts": [
+  {
+   "name": "Zermatt",
+   "latitude": 46.0207,
+   "longitude": 7.7491,
+   "altitude": 2752,
+   "source": "slf:ZER2"
+  },
+  {
+   "name": "Davos",
+   "latitude": 46.8027,
+   "longitude": 9.836,
+   "altitude": 1563,
+   "source": "slf:SLF2"
+  },
+  {
+   "name": "Engelberg",
+   "latitude": 46.8205,
+   "longitude": 8.4057,
+   "altitude": 2149,
+   "source": "slf:TIT2"
+  },
+  {
+   "name": "Verbier",
+   "latitude": 46.0961,
+   "longitude": 7.2286,
+   "altitude": 2550,
+   "source": "slf:ATT2"
+  },
+  {
+   "name": "Grindelwald",
+   "latitude": 46.6244,
+   "longitude": 8.0413,
+   "altitude": 2111,
+   "source": "slf:FIR2"
+  },
+  {
+   "name": "St. Moritz",
+   "latitude": 46.4983,
+   "longitude": 9.839,
+   "altitude": 2512,
+   "source": "slf:BEV2"
+  },
+  {
+   "name": "Andermatt",
+   "latitude": 46.6356,
+   "longitude": 8.5939,
+   "altitude": 2209,
+   "source": "slf:GOS3"
+  },
+  {
+   "name": "Laax",
+   "latitude": 46.8064,
+   "longitude": 9.2581,
+   "altitude": 2325,
+   "source": "slf:CMA2"
+  },
+  {
+   "name": "Adelboden",
+   "latitude": 46.492,
+   "longitude": 7.56,
+   "altitude": 2017,
+   "source": "slf:OTT2"
+  },
+  {
+   "name": "Saas-Fee",
+   "latitude": 46.108,
+   "longitude": 7.927,
+   "altitude": 2680,
+   "source": "slf:SAA4"
+  }
+ ],
+ "swissAnchors": [
+  "BAS",
+  "SMA",
+  "BER",
+  "GVE",
+  "LUG",
+  "LUZ",
+  "SIO",
+  "CHU",
+  "STG",
+  "NEU",
+  "PUY",
+  "SAM",
+  "INT",
+  "ALT",
+  "PAY"
+ ],
+ "foreignTowns": [
+  {
+   "name": "Mulhouse",
+   "latitude": 47.7508,
+   "longitude": 7.3359
+  },
+  {
+   "name": "Colmar",
+   "latitude": 48.0794,
+   "longitude": 7.3585
+  },
+  {
+   "name": "Belfort",
+   "latitude": 47.638,
+   "longitude": 6.8628
+  },
+  {
+   "name": "Waldshut",
+   "latitude": 47.623,
+   "longitude": 8.214
+  },
+  {
+   "name": "Lörrach",
+   "latitude": 47.6156,
+   "longitude": 7.6614
+  },
+  {
+   "name": "Titisee",
+   "latitude": 47.901,
+   "longitude": 8.152
+  },
+  {
+   "name": "Montbéliard",
+   "latitude": 47.51,
+   "longitude": 6.798
+  }
+ ],
+ "dwdRegion": [
+  {
+   "name": "Freiburg",
+   "latitude": 48.0167,
+   "longitude": 7.8333,
+   "altitude": 236,
+   "source": "dwd:10803"
+  },
+  {
+   "name": "EuroAirport",
+   "latitude": 47.6,
+   "longitude": 7.5167,
+   "altitude": 270,
+   "source": "dwd:07299"
+  },
+  {
+   "name": "Klippeneck",
+   "latitude": 48.1167,
+   "longitude": 8.75,
+   "altitude": 973,
+   "source": "dwd:10818"
+  },
+  {
+   "name": "Konstanz",
+   "latitude": 47.6833,
+   "longitude": 9.1833,
+   "altitude": 443,
+   "source": "dwd:10929"
+  },
+  {
+   "name": "Vaduz Fl.",
+   "latitude": 47.1333,
+   "longitude": 9.5167,
+   "altitude": 460,
+   "source": "dwd:06990"
+  }
+ ],
+ "dwdAirport": {
+  "name": "EuroAirport",
+  "latitude": 47.6,
+  "longitude": 7.5167,
+  "altitude": 270,
+  "source": "dwd:07299"
+ },
+ "cityNames": [
+  {
+   "name": "Oberdorf",
+   "latitude": 47.55833,
+   "longitude": 7.30751
+  },
+  {
+   "name": "Altstadt Grossbasel",
+   "latitude": 47.55643,
+   "longitude": 7.58826
+  },
+  {
+   "name": "Altstadt Kleinbasel",
+   "latitude": 47.5607,
+   "longitude": 7.59338
+  },
+  {
+   "name": "Am Ring",
+   "latitude": 47.55877,
+   "longitude": 7.57748
+  },
+  {
+   "name": "Augarten",
+   "latitude": 47.54729,
+   "longitude": 7.76714
+  },
+  {
+   "name": "Bachletten",
+   "latitude": 47.54857,
+   "longitude": 7.57173
+  },
+  {
+   "name": "Bartenheim-La-Chaussée",
+   "latitude": 47.63868,
+   "longitude": 7.51152
+  },
+  {
+   "name": "Bourgfelden",
+   "latitude": 47.57522,
+   "longitude": 7.5512
+  },
+  {
+   "name": "Breite",
+   "latitude": 47.55181,
+   "longitude": 7.61785
+  },
+  {
+   "name": "Bruderholz",
+   "latitude": 47.5308,
+   "longitude": 7.59162
+  },
+  {
+   "name": "Clara",
+   "latitude": 47.56409,
+   "longitude": 7.59663
+  },
+  {
+   "name": "Gotthelf",
+   "latitude": 47.55582,
+   "longitude": 7.57095
+  },
+  {
+   "name": "Grentzingen",
+   "latitude": 47.56405,
+   "longitude": 7.30057
+  },
+  {
+   "name": "Gundeldingen",
+   "latitude": 47.54322,
+   "longitude": 7.59149
+  },
+  {
+   "name": "Hirzbrunnen",
+   "latitude": 47.56887,
+   "longitude": 7.61547
+  },
+  {
+   "name": "Iselin",
+   "latitude": 47.5622,
+   "longitude": 7.566
+  },
+  {
+   "name": "Kleinhüningen",
+   "latitude": 47.58338,
+   "longitude": 7.59757
+  },
+  {
+   "name": "Klybeck",
+   "latitude": 47.5768,
+   "longitude": 7.59015
+  },
+  {
+   "name": "Loechlé",
+   "latitude": 47.65264,
+   "longitude": 7.5046
+  },
+  {
+   "name": "Matthäus",
+   "latitude": 47.56744,
+   "longitude": 7.59154
+  },
+  {
+   "name": "Moyen-Muespach",
+   "latitude": 47.54638,
+   "longitude": 7.38779
+  },
+  {
+   "name": "Muespach-le-Bas",
+   "latitude": 47.54778,
+   "longitude": 7.37277
+  },
+  {
+   "name": "Neuweg",
+   "latitude": 47.61453,
+   "longitude": 7.53513
+  },
+  {
+   "name": "Nollingen",
+   "latitude": 47.57326,
+   "longitude": 7.77185
+  },
+  {
+   "name": "Riburg",
+   "latitude": 47.56812,
+   "longitude": 7.84009
+  },
+  {
+   "name": "Richardshaeuser",
+   "latitude": 47.64492,
+   "longitude": 7.50952
+  },
+  {
+   "name": "Rosental",
+   "latitude": 47.56771,
+   "longitude": 7.60149
+  },
+  {
+   "name": "Schaeferhof",
+   "latitude": 47.66091,
+   "longitude": 7.49655
+  },
+  {
+   "name": "St. Alban",
+   "latitude": 47.54957,
+   "longitude": 7.60505
+  },
+  {
+   "name": "St. Johann",
+   "latitude": 47.56909,
+   "longitude": 7.57593
+  },
+  {
+   "name": "Stetten",
+   "latitude": 47.59976,
+   "longitude": 7.6605
+  },
+  {
+   "name": "Vorstädte",
+   "latitude": 47.55265,
+   "longitude": 7.5888
+  },
+  {
+   "name": "Warmbach",
+   "latitude": 47.55338,
+   "longitude": 7.76542
+  },
+  {
+   "name": "Wettstein",
+   "latitude": 47.56051,
+   "longitude": 7.60479
+  },
+  {
+   "name": "Bellevue",
+   "latitude": 47.55825,
+   "longitude": 7.51719
+  },
+  {
+   "name": "Berges de la Birsig",
+   "latitude": 47.4978,
+   "longitude": 7.48892
+  },
+  {
+   "name": "Brennet",
+   "latitude": 47.58235,
+   "longitude": 7.91173
+  },
+  {
+   "name": "Concorde",
+   "latitude": 47.59302,
+   "longitude": 7.57293
+  },
+  {
+   "name": "Eichmet",
+   "latitude": 47.4827,
+   "longitude": 7.98467
+  },
+  {
+   "name": "Erlenmatt",
+   "latitude": 47.57019,
+   "longitude": 7.60168
+  },
+  {
+   "name": "Friedlingen",
+   "latitude": 47.59073,
+   "longitude": 7.59906
+  },
+  {
+   "name": "Gersbach",
+   "latitude": 47.55036,
+   "longitude": 7.33853
+  },
+  {
+   "name": "Hochkirch",
+   "latitude": 47.66444,
+   "longitude": 7.44289
+  },
+  {
+   "name": "Le Dennach",
+   "latitude": 47.54775,
+   "longitude": 7.31469
+  },
+  {
+   "name": "Les Hameaux",
+   "latitude": 47.60685,
+   "longitude": 7.40466
+  },
+  {
+   "name": "Les Jardins du Talacker",
+   "latitude": 47.55494,
+   "longitude": 7.51336
+  },
+  {
+   "name": "Liebrüti",
+   "latitude": 47.53698,
+   "longitude": 7.72999
+  },
+  {
+   "name": "Messe",
+   "latitude": 47.5653,
+   "longitude": 7.60188
+  },
+  {
+   "name": "Michelfelden",
+   "latitude": 47.59854,
+   "longitude": 7.5556
+  },
+  {
+   "name": "Monenberg",
+   "latitude": 47.65059,
+   "longitude": 7.4548
+  },
+  {
+   "name": "Neumatt",
+   "latitude": 47.59993,
+   "longitude": 7.65308
+  },
+  {
+   "name": "Rodenfeld",
+   "latitude": 47.62998,
+   "longitude": 7.48217
+  },
+  {
+   "name": "Rosenberg",
+   "latitude": 47.55989,
+   "longitude": 7.52683
+  },
+  {
+   "name": "Salzert",
+   "latitude": 47.60339,
+   "longitude": 7.686
+  },
+  {
+   "name": "Tumringen",
+   "latitude": 47.62692,
+   "longitude": 7.65393
+  }
+ ],
+ "townNames": [
+  {
+   "name": "Basel",
+   "latitude": 47.55811,
+   "longitude": 7.58783
+  },
+  {
+   "name": "Lörrach",
+   "latitude": 47.61209,
+   "longitude": 7.66072
+  },
+  {
+   "name": "Rheinfelden (Baden)",
+   "latitude": 47.56026,
+   "longitude": 7.78678
+  },
+  {
+   "name": "Weil am Rhein",
+   "latitude": 47.59328,
+   "longitude": 7.61161
+  },
+  {
+   "name": "Saint-Louis",
+   "latitude": 47.58605,
+   "longitude": 7.56158
+  },
+  {
+   "name": "Reinach BL",
+   "latitude": 47.49354,
+   "longitude": 7.59109
+  },
+  {
+   "name": "Riehen",
+   "latitude": 47.58169,
+   "longitude": 7.64797
+  },
+  {
+   "name": "Allschwil",
+   "latitude": 47.55108,
+   "longitude": 7.53656
+  },
+  {
+   "name": "Muttenz",
+   "latitude": 47.52511,
+   "longitude": 7.64774
+  },
+  {
+   "name": "Bad Säckingen",
+   "latitude": 47.55305,
+   "longitude": 7.94888
+  },
+  {
+   "name": "Pratteln",
+   "latitude": 47.5192,
+   "longitude": 7.69447
+  },
+  {
+   "name": "Binningen",
+   "latitude": 47.53656,
+   "longitude": 7.57008
+  },
+  {
+   "name": "Liestal",
+   "latitude": 47.48397,
+   "longitude": 7.73478
+  },
+  {
+   "name": "Rheinfelden",
+   "latitude": 47.55439,
+   "longitude": 7.79229
+  },
+  {
+   "name": "Münchenstein",
+   "latitude": 47.51879,
+   "longitude": 7.61745
+  },
+  {
+   "name": "Oberwil BL",
+   "latitude": 47.51369,
+   "longitude": 7.55279
+  },
+  {
+   "name": "Möhlin",
+   "latitude": 47.56099,
+   "longitude": 7.84313
+  },
+  {
+   "name": "Birsfelden",
+   "latitude": 47.55422,
+   "longitude": 7.63047
+  },
+  {
+   "name": "Aesch BL",
+   "latitude": 47.46824,
+   "longitude": 7.59804
+  },
+  {
+   "name": "Therwil",
+   "latitude": 47.4993,
+   "longitude": 7.55747
+  },
+  {
+   "name": "Schopfheim",
+   "latitude": 47.65005,
+   "longitude": 7.8217
+  },
+  {
+   "name": "Wehr",
+   "latitude": 47.62861,
+   "longitude": 7.90464
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC News]]></title>
+        <description><![CDATA[BBC News - Europe]]></description>
+        <link>https://www.bbc.co.uk/news/world/europe</link>
+        <image>
+            <url>https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif</url>
+            <title>BBC News</title>
+            <link>https://www.bbc.co.uk/news/world/europe</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Wed, 16 Dec 2026 10:33:22 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/news/world/europe/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
+        <language><![CDATA[en-gb]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[Trump closes G20 summit saying Putin wants a deal, but Zelensky does not]]></title>
+            <description><![CDATA[As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqkgr5yeze9po#0</guid>
+            <pubDate>Wed, 16 Dec 2026 10:02:36 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Russia and Ukraine begin largest prisoner exchange of the war]]></title>
+            <description><![CDATA[The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm4gn138dl9wo#0</guid>
+            <pubDate>Tue, 15 Dec 2026 21:32:38 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AfD premier plans office to organise 'remigration' from eastern German state]]></title>
+            <description><![CDATA[Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c64gn10x8v3go#0</guid>
+            <pubDate>Tue, 15 Dec 2026 17:02:38 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Belgium confirms raids on houses linked to DR Congo president]]></title>
+            <description><![CDATA[Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko#0</guid>
+            <pubDate>Tue, 15 Dec 2026 16:49:17 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd7a/live/8323bca0-f89c-11f1-bf9a-b5a2f62eb40e.jpg"/>
+        </item>
+</channel>
+</rss>

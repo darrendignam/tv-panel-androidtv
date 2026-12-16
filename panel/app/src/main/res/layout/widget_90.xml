@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The panel with 90 s per map: AdapterViewFlipper's interval is fixed in the layout (see PanelSettings.LAYOUTS). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:baselineAligned="false"
+    android:orientation="horizontal">
+
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <AdapterViewFlipper
+            android:id="@+id/frames"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:autoStart="true"
+            android:flipInterval="45000" />
+
+        <include layout="@layout/panel_empty" />
+    </FrameLayout>
+
+    <include layout="@layout/panel_news" />
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sized for the launcher's band between the clock and the dock (888 x 270 dp, 1776 x 540 px on a 2x TV). No
+     update period: refreshes follow viewing (Refresher). -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="888dp"
+    android:minHeight="270dp"
+    android:updatePeriodMillis="0"
+    android:initialLayout="@layout/widget_30"
+    android:previewImage="@drawable/panel_preview"
+    android:resizeMode="none"
+    android:widgetCategory="home_screen" />

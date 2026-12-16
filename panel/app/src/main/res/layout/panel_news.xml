@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The news column: pages that glide up one after another, news and departures taking turns, each with its own
+     heading. Its 190 dp and the 14 dp before it are PanelSize's NEWS_DP and NEWS_GAP_DP: change them together.
+     12 s a page leaves a long departures list time to pan down (anim/pan_N). -->
+<AdapterViewFlipper xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/news"
+    android:layout_width="190dp"
+    android:layout_height="match_parent"
+    android:layout_marginStart="14dp"
+    android:autoStart="true"
+    android:flipInterval="12000"
+    android:inAnimation="@animator/news_in"
+    android:outAnimation="@animator/news_out" />

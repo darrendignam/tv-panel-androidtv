@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weather and news</string>
+    <string name="widget_name">Weather and news panel</string>
+    <string name="settings_title">Weather and news panel</string>
+    <string name="fetching">Fetching the weather…</string>
+    <string name="map_time">Each map: %1$d s</string>
+    <string name="forecast_follow">Forecast: follows the map</string>
+    <string name="forecast_basel">Forecast: always Basel</string>
+    <string name="forecast_place">Forecast: always %1$s</string>
+    <string name="search_hint">Forecast for another place: type a name</string>
+    <string name="searching">Searching…</string>
+    <string name="search_failed">Search failed: %1$s</string>
+    <string name="nothing_found">Nothing found for “%1$s”</string>
+    <string name="departures_on">Departures after each news page: %1$s</string>
+    <string name="departures_off">Departures: off</string>
+    <string name="stop_hint">Departures from another stop: its name or its ID</string>
+    <string name="stop_label">%1$s · %2$s</string>
+    <string name="stop_ids">To find a stop\'s ID, open transport.opendata.ch/v1/locations?query=Bern on a phone, with your stop\'s name in place of Bern: each stop found is listed with its \"id\".</string>
+    <string name="refresh">Refresh now</string>
+    <string name="refreshing">Refreshing…</string>
+    <string name="updated">Updated at %1$s</string>
+    <string name="never_updated">Not updated yet</string>
+    <plurals name="problems">
+        <item quantity="one">%1$d source failed:</item>
+        <item quantity="other">%1$d sources failed:</item>
+    </plurals>
+    <string name="credits">Weather: MeteoSwiss (CC BY 4.0), Deutscher Wetterdienst, WSL Institute for Snow and Avalanche Research SLF, Open-Meteo.com. Maps: © OpenStreetMap contributors (ODbL), Natural Earth. Icons: Meteocons by Bas Milius (MIT). Font: Outfit (OFL). News: bz Basel, Basler Zeitung, BBC, Kyiv Independent, Al Jazeera. Departures: opendata.ch Transport API, from SBB open data.</string>
+</resources>

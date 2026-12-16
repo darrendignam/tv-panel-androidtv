@@ -1,0 +1,52 @@
+[
+  {
+    "key": "basel-city",
+    "title": "Basel",
+    "latitude": 47.5585,
+    "longitude": 7.6,
+    "heightKm": 6.5,
+    "projection": "local",
+    "width": 960,
+    "height": 540
+  },
+  {
+    "key": "greater-basel",
+    "title": "Greater Basel",
+    "latitude": 47.53,
+    "longitude": 7.66,
+    "heightKm": 26.0,
+    "projection": "local",
+    "width": 960,
+    "height": 540
+  },
+  {
+    "key": "three-countries",
+    "title": "Three countries",
+    "latitude": 47.47,
+    "longitude": 7.75,
+    "heightKm": 150.0,
+    "projection": "local",
+    "width": 960,
+    "height": 540
+  },
+  {
+    "key": "switzerland",
+    "title": "Switzerland",
+    "latitude": 46.8,
+    "longitude": 8.23,
+    "heightKm": 245.0,
+    "projection": "local",
+    "width": 960,
+    "height": 540
+  },
+  {
+    "key": "europe",
+    "title": "Europe",
+    "latitude": 49.0,
+    "longitude": 13.5,
+    "heightKm": 2900.0,
+    "projection": "laea",
+    "width": 960,
+    "height": 540
+  }
+]
