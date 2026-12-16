@@ -20,6 +20,10 @@
         tools:ignore="ProtectedPermissions" />
     <!-- Only so Hisense's Launch Management can list the launcher (BootListing below); nothing runs at boot. -->
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- library_recent_apps: the App library's Recent row reads Android's usage history (RecentApps). Usage access
+         is an app op with no settings screen on a TV: adb shell appops set com.gathin.tvhome GET_USAGE_STATS allow. -->
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"
+        tools:ignore="ProtectedPermissions" />
     <!-- YaOS (Yandex TV OS): HDMI, AV and the tuner all play in com.yandex.tv.live, whose activities require
          this permission (protection level normal, so it is granted at install). Ignored on other TVs. -->
     <uses-permission android:name="yandex.tv.permission.ACCESS_TV_SOURCE" />

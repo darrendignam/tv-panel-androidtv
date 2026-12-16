@@ -106,6 +106,8 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
     static final String ACTION_LAUNCHER_SETTINGS = "com.gathin.tvhome.action.LAUNCHER_SETTINGS";
     /** Sent by the "library" action word of app_keys: open the App library over Home (needs app_library). */
     static final String ACTION_APP_LIBRARY = "com.gathin.tvhome.action.APP_LIBRARY";
+    /** A library request this soon after onStart came over an app (openLibraryIfAsked). */
+    private static final long LIBRARY_OVER_APP_MS = 1000;
     /** The system input switcher, forwarded here by InputsRequestActivity while handle_view_inputs is on. */
     static final String ACTION_VIEW_INPUTS = "com.android.tv.action.VIEW_INPUTS";
     /** Tiles per row and dock slots (res/values/config.xml, columns). Set in onCreate. */
@@ -330,6 +332,8 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
     private boolean stopped;
     /** Between onStart and onStop: Home is (at least partly) on screen. */
     private boolean started;
+    /** SystemClock.uptimeMillis() of the last onStart, which comes just before a library request made over an app. */
+    private long startedAt;
     /**
      * Between onResume and onPause: Home is in front. The idle clock only runs then; a key's ACTION_UP can still
      * reach Home after onPause, when that key opened another app, and must not start the clock over the app.
@@ -370,6 +374,11 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
     private AppLibraryDialog appLibrary;
     private boolean appLibrarySelection;
     private boolean libraryOkOpens;
+    private int libraryGridColumns;
+    private boolean libraryRecentApps;
+    private int libraryBackground;
+    /** The pending library request came while another app was in front (openLibraryIfAsked). */
+    private boolean libraryOverApp;
     private boolean libraryFocusPending;
     private RecyclerView.OnScrollListener pendingFocusScroll;
 
@@ -479,6 +488,9 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         homeHoldAppKeys = RemoteKeys.parseHoldAppKeys(cfg.appKeys);
         appLibrarySelection = cfg.appLibrarySelection;
         libraryOkOpens = cfg.libraryOkOpens;
+        libraryGridColumns = cfg.libraryGridColumns;
+        libraryRecentApps = cfg.libraryRecentApps;
+        libraryBackground = cfg.backgroundColor;
         // restore_key_services: after a force stop, put back the remote's accessibility helpers that Android took
         // off the list (needs WRITE_SECURE_SETTINGS, granted by build-and-install with RESTORE_KEY_SERVICES=1).
         if (cfg.restoreKeyServices) ServiceRepair.restore(this);
@@ -1069,6 +1081,9 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         if (intent == null || !ACTION_APP_LIBRARY.equals(intent.getAction())) return false;
         setIntent(new Intent(Intent.ACTION_MAIN));
         if (!appLibraryEnabled) return true;
+        // Over an app, Home was stopped: the intent comes before onStart, or straight after it, by firmware. From
+        // Home, a key helper's invisible trampoline only pauses it.
+        libraryOverApp = !started || SystemClock.uptimeMillis() - startedAt < LIBRARY_OVER_APP_MS;
         getWindow().getDecorView().post(() -> {
             if (!isFinishing() && !isDestroyed()) onLibraryRequested();
         });
@@ -1112,6 +1127,7 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         super.onStart();
         stopped = false;
         started = true;
+        startedAt = SystemClock.uptimeMillis();
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             registerReceiver(timeReceiver, timeFilter, Context.RECEIVER_NOT_EXPORTED);
         } else {
@@ -1866,9 +1882,10 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
             grid.post(() -> {
                 if (libraryFocusPending && appLibrary == null && hasWindowFocus() && !isFinishing()) focusLibrary();
             });
-        }, libraryExcludedApps);
+        }, libraryExcludedApps, libraryGridColumns, libraryRecentApps, libraryBackground);
         openPopup = appLibrary.popup;
-        appLibrary.show();
+        appLibrary.show(libraryOverApp);
+        libraryOverApp = false;
     }
 
     @Override

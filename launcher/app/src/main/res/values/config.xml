@@ -468,6 +468,16 @@
          keeps off Home with hidden_apps. Hold OK still offers Add to Home. app_library_selection wins when both are
          on. Off by default; a theme can set "library_ok_opens": true (also needs app_library). -->
     <bool name="library_ok_opens">false</bool>
+    <!-- The App library full screen, in Home's background colour, as a grid with this many columns (3 to 10), A to Z,
+         instead of one row in a popup. 0 keeps the row. Off by default; a theme can set "library_grid_columns": 8
+         (also needs app_library). -->
+    <integer name="library_grid_columns">0</integer>
+    <!-- A Recent row on top of the library grid: the apps last in front, newest first, from Android's usage history,
+         so it counts an app however it was started. Opened over an app, focus starts on the app before it, so Apps
+         then OK switches back. Needs library_grid_columns and usage access, which a TV has no settings screen for:
+         adb shell appops set com.gathin.tvhome GET_USAGE_STATS allow. Without it the row stays hidden. Off by
+         default; a theme can set "library_recent_apps": true. -->
+    <bool name="library_recent_apps">false</bool>
 
     <!-- Apps pre-seeded into the App library's "added" set at startup (config.xml library_apps, or a theme's
          config.json). They show on Home as if the owner had added them in the App library UI, and stay
